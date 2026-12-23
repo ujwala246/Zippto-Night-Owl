@@ -14,7 +14,7 @@ st.subheader("Late-night Orders: Performance & Profitability")
 
 
 def load_data():
-    df = pd.read_csv("zippto_dashboard_data.csv")
+    df = pd.read_csv("zippto_dashboard_data.zip", compression="zip")
 
     df["order_date"] = pd.to_datetime(df["order_date"])
     df["week"] = df["order_date"].dt.to_period("W").astype(str)
