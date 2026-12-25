@@ -1,4 +1,3 @@
-
 # Zippto Night Owl – Late-Night Orders & Profitability Analysis
 
 ## Project Overview
@@ -35,16 +34,16 @@ This project analyzes Zippto's late-night orders (12 AM–4 AM IST) to understan
 
 ## Project Report
 
-[Download CFO Memo and AI Judgment PDF](Zippto_Night_Owl_CFO_Memo_AI_Judgment.pdf)
+[Download Final CFO Memo and AI Judgment PDF](Zippto_Night_Owl_Final_Submission-v2.pdf)
 
 ## Repository Contents
 
-- `Zippto_Night_Owl_Analysis (1).ipynb` – Data analysis notebook
+- `Zippto_Night_Owl_Analysis1.ipynb` – Data analysis notebook
 - `app.py` – Streamlit dashboard application
 - `experiment_assignment.csv` – Experiment assignment data
 - `zippto_dashboard_data.zip` – Dashboard dataset
 - `requirements.txt` – Project dependencies
-- `Zippto_Night_Owl_CFO_Memo_AI_Judgment.pdf` – Final report
+- `Zippto_Night_Owl_Final_Submission-v2.pdf` – Final report
 
 ## Conclusion
 
